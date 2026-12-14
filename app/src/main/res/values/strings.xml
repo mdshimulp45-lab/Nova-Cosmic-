@@ -1,0 +1,97 @@
+<resources>
+    <string name="app_name">বাকির খাতা</string>
+    <string name="app_subtitle">ফোনেই নিরাপদ হিসাব</string>
+
+    <!-- Home summary -->
+    <string name="total_due_all_customers">সব ক্রেতার কাছে মোট পাওনা</string>
+    <string name="todays_credit">আজকের বাকি</string>
+    <string name="todays_collection">আজকের আদায়</string>
+    <string name="total_customers_count">মোট ক্রেতা: %1$s জন</string>
+    <string name="backup_restore_button">ব্যাকআপ</string>
+
+    <!-- Search and customer list -->
+    <string name="customer_list_title">ক্রেতার তালিকা (বেশি বাকি উপরে)</string>
+    <string name="search_customers_hint">নাম বা মোবাইল নম্বর দিয়ে খুঁজুন…</string>
+    <string name="clear_search_description">খোঁজা মুছে ফেলুন</string>
+    <string name="add_customer_button">নতুন ক্রেতা</string>
+    <string name="due_label">বাকি</string>
+    <string name="paid_up_label">পরিশোধিত</string>
+    <string name="advance_label">জমা</string>
+    <string name="empty_customers_title">এখনও কোনো ক্রেতা যোগ করা হয়নি</string>
+    <string name="empty_customers_hint">নিচের "নতুন ক্রেতা" বোতামে চাপ দিয়ে প্রথম ক্রেতা যোগ করুন।</string>
+    <string name="empty_search_title">কোনো ক্রেতা পাওয়া যায়নি</string>
+    <string name="empty_search_hint">সঠিক নাম বা মোবাইল নম্বর লিখে আবার চেষ্টা করুন।</string>
+
+    <!-- Add / Edit customer dialog -->
+    <string name="add_customer_dialog_title">নতুন ক্রেতা যোগ করুন</string>
+    <string name="edit_customer_dialog_title">ক্রেতার তথ্য পরিবর্তন</string>
+    <string name="customer_name_label">ক্রেতার নাম</string>
+    <string name="customer_name_placeholder">যেমন: মোঃ করিম মিয়া</string>
+    <string name="customer_phone_label">মোবাইল নম্বর</string>
+    <string name="customer_phone_placeholder">যেমন: 01712345678</string>
+    <string name="error_empty_name">দয়া করে ক্রেতার নাম লিখুন</string>
+    <string name="error_empty_phone">দয়া করে সঠিক মোবাইল নম্বর লিখুন</string>
+    <string name="save_button">সংরক্ষণ করুন</string>
+    <string name="cancel_button">বাতিল</string>
+
+    <!-- Customer detail screen -->
+    <string name="back_button_description">পেছনে যান</string>
+    <string name="call_customer_description">ক্রেতাকে কল করুন</string>
+    <string name="edit_customer_description">তথ্য পরিবর্তন</string>
+    <string name="delete_customer_description">ক্রেতা মুছে ফেলুন</string>
+    <string name="current_due_title">বর্তমান মোট বাকি</string>
+    <string name="total_credit_given">মোট বাকি দিয়েছেন</string>
+    <string name="total_payment_received">মোট টাকা পেয়েছেন</string>
+    <string name="action_give_credit">বাকি দিলাম</string>
+    <string name="action_take_payment">টাকা পেলাম</string>
+    <string name="whatsapp_reminder_button">হোয়াটসঅ্যাপে মনে করিয়ে দিন</string>
+    <string name="transaction_history_title">লেনদেনের সম্পূর্ণ ইতিহাস</string>
+    <string name="empty_transactions_title">কোনো লেনদেন নেই</string>
+    <string name="empty_transactions_hint">উপরের "বাকি দিলাম" বা "টাকা পেলাম" বোতামে চাপ দিয়ে হিসাব লিখুন।</string>
+    <string name="today_label">আজ</string>
+    <string name="yesterday_label">গতকাল</string>
+    <string name="delete_transaction_description">লেনদেন মুছুন</string>
+
+    <!-- Add transaction sheet/dialog -->
+    <string name="add_credit_title">বাকি দিলাম (হিসাব লিখুন)</string>
+    <string name="add_payment_title">টাকা পেলাম (আদায় লিখুন)</string>
+    <string name="amount_label">টাকার পরিমাণ (৳)</string>
+    <string name="amount_placeholder">যেমন: 500</string>
+    <string name="date_label">তারিখ</string>
+    <string name="change_date_button">তারিখ বদলান</string>
+    <string name="note_label">বিবরণ / নোট (ঐচ্ছিক)</string>
+    <string name="note_placeholder_credit">যেমন: চাল, ডাল ও তেল</string>
+    <string name="note_placeholder_payment">যেমন: নগদ পরিশোধ</string>
+    <string name="error_invalid_amount">দয়া করে সঠিক টাকার পরিমাণ লিখুন</string>
+
+    <!-- Confirmations -->
+    <string name="confirm_delete_customer_title">ক্রেতা মুছে ফেলবেন?</string>
+    <string name="confirm_delete_customer_message">%1$s-এর নাম ও সকল লেনদেনের ইতিহাস স্থায়ীভাবে মুছে যাবে।</string>
+    <string name="confirm_delete_transaction_title">লেনদেনটি মুছে ফেলবেন?</string>
+    <string name="confirm_delete_transaction_message">এই লেনদেন (%1$s) মুছে ফেললে ক্রেতার বর্তমান বাকি পুনরায় হিসাব করা হবে।</string>
+    <string name="confirm_delete_button">হ্যাঁ, মুছে ফেলুন</string>
+
+    <!-- Backup & Restore -->
+    <string name="backup_dialog_title">তথ্য ব্যাকআপ ও রিস্টোর</string>
+    <string name="backup_dialog_subtitle">আপনার ফোনের সকল ক্রেতা ও বাকি হিসাব ফাইল হিসেবে নিরাপদে রাখুন বা আগের ফাইল থেকে ফিরিয়ে আনুন।</string>
+    <string name="backup_export_button">ফাইলে ব্যাকআপ নিন</string>
+    <string name="backup_export_hint">ফোনের স্টোরেজে একটি JSON ফাইল সেভ হবে</string>
+    <string name="backup_restore_button_label">ফাইল থেকে রিস্টোর করুন</string>
+    <string name="backup_restore_hint">আগে সেভ করা ব্যাকআপ ফাইল বেছে নিন</string>
+    <string name="confirm_restore_title">ব্যাকআপ থেকে রিস্টোর করবেন?</string>
+    <string name="confirm_restore_message">ফাইলে থাকা %1$s জন ক্রেতা এবং %2$s টি লেনদেন ফিরিয়ে আনা হবে। বর্তমানের সকল তথ্য বদলে যাবে।</string>
+    <string name="confirm_restore_button">হ্যাঁ, রিস্টোর করুন</string>
+    <string name="backup_success_message">ব্যাকআপ সফলভাবে সেভ হয়েছে!</string>
+    <string name="restore_success_message">তথ্য সফলভাবে রিস্টোর হয়েছে!</string>
+    <string name="backup_error_message">ব্যাকআপ সেভ করতে সমস্যা হয়েছে। আবার চেষ্টা করুন।</string>
+    <string name="restore_error_message">সঠিক ব্যাকআপ ফাইল নয় বা ফাইল পড়া যায়নি।</string>
+    <string name="close_button">বন্ধ করুন</string>
+
+    <!-- WhatsApp & Phone -->
+    <string name="whatsapp_message_due">আসসালামু আলাইকুম %1$s, আশা করি ভালো আছেন। আমার দোকানে আপনার বর্তমান বাকি রয়েছে ৳ %2$s। সুবিধামতো সময়ে পরিশোধ করলে কৃতজ্ঞ থাকব। ধন্যবাদ।</string>
+    <string name="whatsapp_message_paid">আসসালামু আলাইকুম %1$s, আশা করি ভালো আছেন। আমার দোকানে আপনার কোনো বাকি নেই। আমাদের সাথে থাকার জন্য ধন্যবাদ।</string>
+    <string name="whatsapp_not_installed_error">এই ফোনে হোয়াটসঅ্যাপ বা ব্রাউজার খোলা যায়নি।</string>
+    <string name="dialer_error">ফোন ডায়ালার খোলা যায়নি।</string>
+    <string name="transaction_saved_message">হিসাব সফলভাবে সংরক্ষণ করা হয়েছে</string>
+    <string name="customer_saved_message">ক্রেতার তথ্য সংরক্ষণ করা হয়েছে</string>
+</resources>

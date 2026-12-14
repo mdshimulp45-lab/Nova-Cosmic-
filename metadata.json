@@ -1,0 +1,6 @@
+{
+  "name": "বাকির খাতা",
+  "description": "ছোট দোকানদারদের জন্য সহজ ও নিরাপদ বাকি হিসাব রাখার খাতা",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
